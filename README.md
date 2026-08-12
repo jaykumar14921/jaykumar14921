@@ -1,19 +1,9 @@
-&lt;p align="center"&gt;
-  &lt;img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Jay%20Kumar&fontSize=60&fontAlignY=35&desc=Frontend%20Developer%20%7C%20React%20Enthusiast%20%7C%20Open%20Source%20Contributor&descAlignY=55&descSize=18" /&gt;
-&lt;/p&gt;
+# Hi there, I'm Jay Kumar 👋
 
-&lt;h1 align="center"&gt;Hi there, I'm Jay Kumar 👋&lt;/h1&gt;
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=React+Developer;Building+Full-Stack+Apps;Open+Source+Contributor;Always+Learning+New+Things)
 
-&lt;p align="center"&gt;
-  &lt;a href="https://github.com/jaykumar14921"&gt;
-    &lt;img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=React+Developer;Building+Full-Stack+Apps;Open+Source+Contributor;Always+Learning+New+Things" alt="Typing SVG" /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
-
-&lt;p align="center"&gt;
-  &lt;img src="https://komarev.com/ghpvc/?username=jaykumar14921&label=Profile%20views&color=0e75b6&style=flat" alt="jaykumar14921" /&gt;
-  &lt;img src="https://img.shields.io/github/followers/jaykumar14921?label=Followers&style=social" alt="followers" /&gt;
-&lt;/p&gt;
+![Profile Views](https://komarev.com/ghpvc/?username=jaykumar14921&label=Profile%20views&color=0e75b6&style=flat)
+![Followers](https://img.shields.io/github/followers/jaykumar14921?label=Followers&style=social)
 
 ---
 
@@ -31,37 +21,31 @@
 
 ## 🛠️ Tech Stack
 
-&lt;p align="center"&gt;
-  &lt;img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" /&gt;
-  &lt;img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" /&gt;
-  &lt;img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" /&gt;
-  &lt;img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /&gt;
-&lt;/p&gt;
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
 ## 📊 GitHub Stats
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-readme-stats.vercel.app/api?username=jaykumar14921&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" /&gt;
-  &lt;br/&gt;
-  &lt;img src="https://github-readme-streak-stats.herokuapp.com/?user=jaykumar14921&theme=tokyonight&hide_border=true" alt="GitHub Streak" /&gt;
-  &lt;br/&gt;
-  &lt;img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaykumar14921&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" /&gt;
-&lt;/p&gt;
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=jaykumar14921&show_icons=true&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=jaykumar14921&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jaykumar14921&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🏆 GitHub Trophies
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-profile-trophy.vercel.app/?username=jaykumar14921&theme=tokyonight&no-frame=true&row=1" alt="Trophies" /&gt;
-&lt;/p&gt;
+![Trophies](https://github-profile-trophy.vercel.app/?username=jaykumar14921&theme=tokyonight&no-frame=true&row=1)
 
 ---
 
@@ -81,11 +65,7 @@
 
 ## 🤝 Open Source Contributions
 
-&lt;p align="center"&gt;
-  &lt;a href="https://github.com/freeCodeCamp/freeCodeCamp"&gt;
-    &lt;img src="https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+[![freeCodeCamp](https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white)](https://github.com/freeCodeCamp/freeCodeCamp)
 
 &gt; Proud contributor to **freeCodeCamp** — improved operator precedence lecture documentation 📖
 
@@ -93,27 +73,15 @@
 
 ## 📈 Contribution Graph
 
-&lt;p align="center"&gt;
-  &lt;img src="https://github-readme-activity-graph.vercel.app/graph?username=jaykumar14921&theme=tokyo-night&hide_border=true" alt="Contribution Graph" /&gt;
-&lt;/p&gt;
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=jaykumar14921&theme=tokyo-night&hide_border=true)
 
 ---
 
 ## 🤝 Connect With Me
 
-&lt;p align="center"&gt;
-  &lt;a href="mailto:jaykumar14921@gmail.com"&gt;
-    &lt;img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /&gt;
-  &lt;/a&gt;
-  &lt;a href="https://github.com/jaykumar14921"&gt;
-    &lt;img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /&gt;
-  &lt;/a&gt;
-&lt;/p&gt;
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jaykumar14921@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/jaykumar14921)
 
 ---
 
-&lt;p align="center"&gt;
-  &lt;img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" /&gt;
-&lt;/p&gt;
-
-&lt;p align="center"&gt;💙 Thanks for stopping by! Let's build something amazing together! 💙&lt;/p&gt;
+💙 Thanks for stopping by! Let's build something amazing together! 💙
