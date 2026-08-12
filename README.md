@@ -2,7 +2,7 @@
   &lt;img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Jay%20Kumar&fontSize=60&fontAlignY=35&desc=Frontend%20Developer%20%7C%20React%20Enthusiast%20%7C%20Open%20Source%20Contributor&descAlignY=55&descSize=18" /&gt;
 &lt;/p&gt;
 
-&lt;h1 align="center"&gt;Hi there, I'm Jay 👋&lt;/h1&gt;
+&lt;h1 align="center"&gt;Hi there, I'm Jay Kumar 👋&lt;/h1&gt;
 
 &lt;p align="center"&gt;
   &lt;a href="https://github.com/jaykumar14921"&gt;
@@ -84,12 +84,6 @@
 &lt;p align="center"&gt;
   &lt;a href="https://github.com/freeCodeCamp/freeCodeCamp"&gt;
     &lt;img src="https://img.shields.io/badge/freeCodeCamp-0A0A23?style=for-the-badge&logo=freecodecamp&logoColor=white" /&gt;
-  &lt;/a&gt;
-  &lt;a href="https://github.com/manpreetmakin/convertify"&gt;
-    &lt;img src="https://img.shields.io/badge/convertify-FF6B6B?style=for-the-badge&logo=github&logoColor=white" /&gt;
-  &lt;/a&gt;
-  &lt;a href="https://github.com/manpreetmakin/stitch"&gt;
-    &lt;img src="https://img.shields.io/badge/stitch-4ECDC4?style=for-the-badge&logo=github&logoColor=white" /&gt;
   &lt;/a&gt;
 &lt;/p&gt;
 
